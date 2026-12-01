@@ -1,8 +1,3 @@
-#===========================================================
-# Deploy.ps1
-# Simple PowerShell-based Windows deployment
-#===========================================================
-
 $ImageFile   = "\\DeployServer\Images\Windows11.wim"
 $DriverRoot  = "\\DeployServer\Drivers"
 $DiskNumber  = 0
